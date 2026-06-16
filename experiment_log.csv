@@ -2,3 +2,4 @@ Submission File, Model, Features, CV Score, Kaggle Score, Rank
 v01_linear.csv, Linear Regression, Basic, -, 0.20025, 4632
 v02_log_target.csv, Linear Regression, Log Target, 0.15497, 0.14959, 3744
 v03_ridge.csv, Ridge Regression, GridSearch(alpha=10), 0.13919, 0.13346, 2603
+v04_lasso.csv, Lasso Regression, alpha=0.001, 0.13689, 0.13367, 2604
