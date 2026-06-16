@@ -1,2 +1,3 @@
-Submission File, Model, Features, Kaggle Score, Rank
-v01_linear.csv, Linear Regression, Basic, 0.20025, 4632
+Submission File, Model, Features, CV Score, Kaggle Score, Rank
+v01_linear.csv, Linear Regression, Basic, -, 0.20025, 4632
+v02_log_target.csv, Linear Regression, Log Target, 0.15497, 0.14959, 3744
