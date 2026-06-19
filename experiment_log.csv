@@ -7,3 +7,4 @@ v05_random_forest.csv, Random Forest, 'n_estimators': 500 'min_samples_split': 2
 v06_xgboost.csv, XGBoost, 'subsample': 0.8 'n_estimators': 200 'max_depth': 3 'learning_rate': 0.05 'colsample_bytree': 0.8, 0.12382, 0.13302, 2554
 v07_ordinal_features.csv, XGBoost, ordinal encoding, 0.12432, 0.13191, 2456
 v08_feature_engineering.csv, XGBoost, feature engineering on age, 0.12414, 0.12984, 2205
+v09_feature_engineering.csv2, XGBoost, complex feature engineering, 0.11981, 0.13146, 2212
