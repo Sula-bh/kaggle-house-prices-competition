@@ -8,3 +8,4 @@ v06_xgboost.csv, XGBoost, 'subsample': 0.8 'n_estimators': 200 'max_depth': 3 'l
 v07_ordinal_features.csv, XGBoost, ordinal encoding, 0.12432, 0.13191, 2456
 v08_feature_engineering.csv, XGBoost, feature engineering on age, 0.12414, 0.12984, 2205
 v09_feature_engineering.csv2, XGBoost, complex feature engineering, 0.11981, 0.13146, 2212
+v10_feature_engineering2_improv.csv, XGBoost, L1 and L2 regularization, 0.11546, 0.12608, 1593
